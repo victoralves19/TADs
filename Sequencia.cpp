@@ -23,6 +23,7 @@ void Sequencia::resize() {
 }
 
 void Sequencia::insert(int pos, int elem) {
+    // Garante a integridade dos limites do array (Bounds Checking)
     if (pos < 0 || pos > current_size) {
         throw std::out_of_range("Posicao invalida.");
     }

@@ -63,6 +63,8 @@ bool Conjunto::add(int elem) {
 bool Conjunto::remove(int elem) {
     for (int i = 0; i < current_size; i++) {
         if (data[i] == elem) {
+            // Por ser um conjunto não ordenado, substitui o elemento removido 
+            // pelo último da lista para otimizar o tempo de remoção para O(1) após a busca.
             data[i] = data[current_size - 1]; // Substitui pelo ultimo elemento (nao ordenado)
             current_size--;
             return true;
